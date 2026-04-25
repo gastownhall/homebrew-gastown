@@ -10,20 +10,20 @@ class Gastown < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/gastownhall/gastown/releases/download/v1.0.1/gastown_1.0.1_darwin_arm64.tar.gz"
-      sha256 "3c2424b8610b18c9e0cd85cd18d7c0eceee7dfb4a12f69c78a352da5f189ba75"
+      sha256 "7b7a7629f73350e2bb0dfa9c5a2828172d8cc440e3f9a8821477f278e19b10b8"
     else
       url "https://github.com/gastownhall/gastown/releases/download/v1.0.1/gastown_1.0.1_darwin_amd64.tar.gz"
-      sha256 "bbec5e516b7ec2ec8b7c6a2b19ad1cf7632b5e717018264ce20d744f5aa02a42"
+      sha256 "109c923677aa774f500d67c515bc4b9cf278b5e8dbf7b622290fb8879bf13ef5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/gastownhall/gastown/releases/download/v1.0.1/gastown_1.0.1_linux_arm64.tar.gz"
-      sha256 "bded0e77679991327a5178dd356f7373ff2c2eacee3c340deec269ac96596e5a"
+      sha256 "eb08e49871f0030d9cbed742cd0005574035d3b8a150951130597cbc756683cb"
     else
       url "https://github.com/gastownhall/gastown/releases/download/v1.0.1/gastown_1.0.1_linux_amd64.tar.gz"
-      sha256 "5db205c3747b6d999b2b07183658d13f4a6b750dace411f3553d395cd6a7c56c"
+      sha256 "929b2d73586a4037eb71e00ffed3d62c3e2c4dece2163c63c2a9310ad6889ba5"
     end
   end
 
