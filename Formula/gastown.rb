@@ -4,26 +4,26 @@
 class Gastown < Formula
   desc "Multi-agent workspace manager"
   homepage "https://github.com/gastownhall/gastown"
-  version "1.2.0"
+  version "1.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/gastownhall/gastown/releases/download/v1.2.0/gastown_1.2.0_darwin_arm64.tar.gz"
-      sha256 "c31fbbe6014befccf8ae464124288c087e2e7a600abae732c463b13dce37a951"
+      url "https://github.com/gastownhall/gastown/releases/download/v1.2.1/gastown_1.2.1_darwin_arm64.tar.gz"
+      sha256 "03cd4dc54939190a90b711d01c7c7ae7483337d5353e51da6005848f20e9355e"
     else
-      url "https://github.com/gastownhall/gastown/releases/download/v1.2.0/gastown_1.2.0_darwin_amd64.tar.gz"
-      sha256 "5c7049503f3bbd777d338e50fe9682279813684f84d2dbea215dabe75526c419"
+      url "https://github.com/gastownhall/gastown/releases/download/v1.2.1/gastown_1.2.1_darwin_amd64.tar.gz"
+      sha256 "b6901dab8c069f451c9a1d27e5bc0f58412c9860ec96aca5b1935edeb09ad75b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/gastownhall/gastown/releases/download/v1.2.0/gastown_1.2.0_linux_arm64.tar.gz"
-      sha256 "0386f14534d57434f34b8cf23f99043e4d826704ea09832d62fa1510b4bfd359"
+      url "https://github.com/gastownhall/gastown/releases/download/v1.2.1/gastown_1.2.1_linux_arm64.tar.gz"
+      sha256 "955066db97c1782935bf6413fd5ad9dc3c699a76a5b38eb34c0f192484a240d4"
     else
-      url "https://github.com/gastownhall/gastown/releases/download/v1.2.0/gastown_1.2.0_linux_amd64.tar.gz"
-      sha256 "952e5375c451b9e56e1e7e8ade2348562c5f2e495cf01c7e430b5a55fe2f0e63"
+      url "https://github.com/gastownhall/gastown/releases/download/v1.2.1/gastown_1.2.1_linux_amd64.tar.gz"
+      sha256 "cc81f0a55c1f30986759ec8a924e232316c1532900d61af241965ebc0127eb05"
     end
   end
 
